@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ec54dbb4-52ca-460e-9149-4acfeee3036c",
+    "fileName": "lv_0_20261216141542.mp4",
+    "storedName": "ec54dbb4-52ca-460e-9149-4acfeee3036c.mp4",
+    "thumbnailName": "ec54dbb4-52ca-460e-9149-4acfeee3036c.jpg",
+    "metadata": {
+      "width": 1920,
+      "height": 1080,
+      "codedWidth": 1920,
+      "codedHeight": 1080,
+      "fps": 60,
+      "duration": 116.317,
+      "size": 257904912,
+      "codec": "h264",
+      "bitrate": 17738122,
+      "pixFmt": "yuv420p",
+      "hasAudio": true,
+      "audioCodec": "aac",
+      "rotation": 0,
+      "container": "mov"
+    },
+    "analysis": {
+      "method": "heuristic",
+      "summary": "1920×1080 at 60 fps · healthy bitrate · balanced exposure",
+      "notes": [
+        "Heuristic pass sampled 4 frames for luminance, contrast and chroma.",
+        "The source carries 0.143 bits per pixel per frame, which suggests low compression headroom.",
+        "Exposure is in a natural range.",
+        "These are measurable image signals, not a neural quality score. Neural face restoration and super-resolution are not installed."
+      ],
+      "sampledFrames": 4,
+      "signals": {
+        "bitsPerPixel": 0.1426,
+        "averageLuma": 69.2,
+        "contrast": 70.8,
+        "saturation": 6.3,
+        "chromaU": 125.5,
+        "chromaV": 130.2,
+        "exposure": "balanced",
+        "contrastLevel": "balanced",
+        "saturationLevel": "low",
+        "compressionRisk": "low",
+        "noiseRisk": "low",
+        "fpsClass": "high"
+      },
+      "recommended": {
+        "resolution": "source",
+        "fps": "source",
+        "model": "builtin",
+        "strength": 74,
+        "detail": 68,
+        "texture": 62,
+        "sharpening": 58,
+        "denoise": 12,
+        "artifactRemoval": 12,
+        "blurReduction": 24,
+        "faceEnhancement": false,
+        "colorCorrection": true,
+        "whiteBalance": true,
+        "hdrTone": true,
+        "colorIntensity": 64,
+        "interpolation": false,
+        "motionSmoothness": 72,
+        "stabilization": false,
+        "format": "mp4",
+        "quality": "high",
+        "compression": "balanced",
+        "audioMode": "preserve"
+      }
+    },
+    "createdAt": "2026-12-16T13:09:55.296Z"
+  }
+]

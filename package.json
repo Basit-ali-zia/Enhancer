@@ -1,0 +1,23 @@
+{
+  "name": "lumen-video-enhancer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lumen — a professional, local-first video enhancement studio powered by FFmpeg.",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c magenta,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client && npm run build -w server",
+    "start": "npm run start -w server",
+    "typecheck": "npm run typecheck -w client && npm run typecheck -w server",
+    "clean": "rm -rf client/dist server/dist"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

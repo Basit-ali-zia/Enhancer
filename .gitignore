@@ -1,0 +1,20 @@
+node_modules/
+.node/
+.env
+.env.*
+!.env.example
+.DS_Store
+dist/
+build/
+
+# Build files
+dist/
+build/
+
+# Local generated data
+server/data/uploads/
+server/data/outputs/
+server/data/thumbs/
+
+# Netlify local state
+client/.netlify/
